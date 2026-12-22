@@ -25,12 +25,12 @@ The animation is a solved problem too. A search keeps swapping the two products 
 
 ## Publications
 
-- 2026. *The Mergeable Storage Location Assignment Problem: A Flow-Based Decomposition with Energy and Carbon Accounting.* CIE53, Abu Dhabi. Best Graduate Student Paper Award. [Abstract](https://www.cie2026.science/sections/I17/220)
-- 2026. *Storage Location Assignment with Mergeable Locations.* ROADEF, Tours. [HAL](https://hal.science/hal-05534864)
-- 2025. *Optimizing Automated Warehouse Operations: A Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP).* IEEE SoSE, Tirana. [IEEE](https://ieeexplore.ieee.org/document/11083830), [HAL](https://hal.science/hal-05464805)
-- 2025. *Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP) in Automated Warehouse Environments.* ROADEF, Champs-sur-Marne. [HAL](https://hal.science/hal-05464820)
-- 2024. *Strategic Solutions for Warehouse Optimization: Tackling the Storage Location Assignment Problem.* ROADEF, Amiens. [HAL](https://hal.science/hal-04747824)
-- 2023. *Optimizing Warehouse Storage: The Location Assignment Problem.* ICITEE, Tirana. [HAL](https://hal.science/hal-04333396)
+- *The Mergeable Storage Location Assignment Problem: A Flow-Based Decomposition with Energy and Carbon Accounting.* CIE53, Abu Dhabi, 2026. Best Graduate Student Paper Award. [Abstract](https://www.cie2026.science/sections/I17/220)
+- *Storage Location Assignment with Mergeable Locations.* ROADEF, Tours, 2026. [HAL](https://hal.science/hal-05534864)
+- *Optimizing Automated Warehouse Operations: A Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP).* IEEE SoSE, Tirana, 2025. [IEEE](https://ieeexplore.ieee.org/document/11083830), [HAL](https://hal.science/hal-05464805)
+- *Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP) in Automated Warehouse Environments.* ROADEF, Champs-sur-Marne, 2025. [HAL](https://hal.science/hal-05464820)
+- *Strategic Solutions for Warehouse Optimization: Tackling the Storage Location Assignment Problem.* ROADEF, Amiens, 2024. [HAL](https://hal.science/hal-04747824)
+- *Optimizing Warehouse Storage: The Location Assignment Problem.* ICITEE, Tirana, 2023. [HAL](https://hal.science/hal-04333396)
 
 I am first author on all six, with Marwane Bouznif, Dritan Nace and Antoine Jouglet.
 
