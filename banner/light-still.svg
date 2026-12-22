@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Ermal Belul, operations research scientist</title>
+<desc id="d">Ten products move between storage slots in 5 swaps. Travel between items ordered together falls from 282 to 156.</desc>
+<rect x="1" y="1" width="1198" height="328" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="48" y="118" font-size="56" font-weight="700" fill="#1f2328">Ermal Belul</text>
+<text x="50" y="164" font-size="25" fill="#1f2328">Operations research scientist, PhD</text>
+<text x="50" y="212" font-size="22" fill="#59636e">I build optimization models</text>
+<text x="50" y="242" font-size="22" fill="#59636e">and check that their answers hold.</text>
+<rect x="604" y="32" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="716" y="32" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="828" y="32" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="940" y="32" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="1052" y="32" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="604" y="152" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="716" y="152" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="828" y="152" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="940" y="152" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="1052" y="152" width="86" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="1095" y1="183" x2="983" y2="63" stroke="#0072B2" stroke-width="4.3" stroke-linecap="round" opacity="0.6"></line>
+<line x1="1095" y1="183" x2="1095" y2="63" stroke="#0072B2" stroke-width="4.3" stroke-linecap="round" opacity="0.6"></line>
+<line x1="1095" y1="183" x2="983" y2="183" stroke="#0072B2" stroke-width="3.1" stroke-linecap="round" opacity="0.6"></line>
+<line x1="983" y1="63" x2="1095" y2="63" stroke="#0072B2" stroke-width="5.6" stroke-linecap="round" opacity="0.6"></line>
+<line x1="983" y1="63" x2="983" y2="183" stroke="#0072B2" stroke-width="3.7" stroke-linecap="round" opacity="0.6"></line>
+<line x1="1095" y1="63" x2="983" y2="183" stroke="#0072B2" stroke-width="3.1" stroke-linecap="round" opacity="0.6"></line>
+<line x1="871" y1="183" x2="759" y2="63" stroke="#E69F00" stroke-width="3.7" stroke-linecap="round" opacity="0.6"></line>
+<line x1="871" y1="183" x2="871" y2="63" stroke="#E69F00" stroke-width="5" stroke-linecap="round" opacity="0.6"></line>
+<line x1="759" y1="63" x2="871" y2="63" stroke="#E69F00" stroke-width="5" stroke-linecap="round" opacity="0.6"></line>
+<line x1="759" y1="183" x2="647" y2="183" stroke="#009E73" stroke-width="5" stroke-linecap="round" opacity="0.6"></line>
+<line x1="759" y1="183" x2="647" y2="63" stroke="#009E73" stroke-width="3.1" stroke-linecap="round" opacity="0.6"></line>
+<line x1="647" y1="183" x2="647" y2="63" stroke="#009E73" stroke-width="4.3" stroke-linecap="round" opacity="0.6"></line>
+<g transform="translate(1095 183)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#0072B2"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">A1</text></g>
+<g transform="translate(983 63)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#0072B2"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">A2</text></g>
+<g transform="translate(1095 63)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#0072B2"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">A3</text></g>
+<g transform="translate(983 183)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#0072B2"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">A4</text></g>
+<g transform="translate(871 183)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#E69F00"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#1f2328">B1</text></g>
+<g transform="translate(759 63)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#E69F00"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#1f2328">B2</text></g>
+<g transform="translate(871 63)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#E69F00"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#1f2328">B3</text></g>
+<g transform="translate(759 183)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#009E73"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#0b1f18">C1</text></g>
+<g transform="translate(647 183)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#009E73"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#0b1f18">C2</text></g>
+<g transform="translate(647 63)"><rect x="-35" y="-24" width="70" height="48" rx="7" fill="#009E73"/><text y="8" font-size="23" font-weight="700" text-anchor="middle" fill="#0b1f18">C3</text></g>
+<text x="604" y="254" font-size="19" fill="#59636e">Travel between items ordered together</text>
+<g><text x="1138" y="254" font-size="28" font-weight="700" text-anchor="end" fill="#1f2328"><tspan font-size="19" fill="#59636e">282 to </tspan><tspan>156</tspan></text><text x="604" y="304" font-size="19" fill="#59636e">None of the 3,628,800 possible layouts is shorter</text></g>
+<rect x="604" y="268" width="534" height="10" rx="5" fill="#d0d7de"/>
+<rect x="604" y="268" width="295.4" height="10" rx="5" fill="#0072B2"></rect>
+</svg>

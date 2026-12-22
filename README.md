@@ -1,15 +1,41 @@
-# 💫 About Me:
-**Operations Research Scientist | Optimization, Machine Learning, Applied Mathematics**<br><br>I design optimization algorithms for large, real-world decision problems and turn them into working software. I hold a PhD in Operations Research and AI from **UTC, Heudiasyc lab** (France), defended in November 2026 and carried out in industry with **Savoye**, a warehouse software company. I recently joined **5 Degrés SUD**.<br><br>🔬 **Research**<br>• Storage location assignment in warehouses (SLAP, CSLAP, MSLAP), including energy and carbon accounting<br>• 🏆 Best Graduate Student Paper Award, **CIE53** (Abu Dhabi, 2026)<br>• Four earlier conference papers: ROADEF 2026, SOSE 2025, ROADEF 2024, ICITEE 2023<br><br>🧮 **Methods and solvers**<br>• MILP, column generation, matheuristics, network flow, constraint programming, graph algorithms<br>• Gurobi, CPLEX, Hexaly, OR-Tools<br><br>🌱 **Exploring**: robust optimization, ML engineering, evidential reasoning (Dempster-Shafer)<br>👯 **Open to collaborating on**: optimization, learning-based methods for combinatorial problems, AI agents for decision making<br>🌍 **Languages**: English, French, Albanian
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="banner/dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner/light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="banner/dark.svg">
+  <img src="banner/light.svg" width="100%" alt="Ermal Belul, operations research scientist, PhD. Animation: ten products move between storage slots until items ordered together sit close. Travel falls from 282 to 156, and none of the 3,628,800 possible layouts is shorter.">
+</picture>
 
+I turn industrial decisions into optimization models and check that the answers hold: against solver bounds, against a second solver, and on orders the model has not seen.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ermal-belul) 
+My PhD is in operations research and computer science, from Université de Technologie de Compiègne (Heudiasyc lab) with the intralogistics company Savoye. I defended it in November 2026. I now do research in operations research, machine learning and AI at 5 Degrés.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat-square&logo=latex&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=flat-square&logo=playwright&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ermaljsx&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ermaljsx&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ermaljsx&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+## Selected work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Warehouse slots that can merge
+
+A warehouse decides which product goes in which slot. My model also decides the slot sizes, by merging neighbouring slots for products that need more room.
+
+On a site with 1,543 products and 3,285 locations, I solved the full model to proven optimality with HiGHS (4.84 million binary variables, about one hour). The optimal layout has a 24.5% lower cost index and 12.0% less modelled handling energy than the layout the client had deployed. Both figures come from my thesis. They are computed on recorded data, and the layout has not been installed.
+
+The paper won the Best Graduate Student Paper Award at CIE53 in 2026.
+
+### The banner above
+
+The animation is a solved problem too. A search keeps swapping the two products that help most, until no swap helps. [`banner/build.py`](banner/build.py) then costs all 3,628,800 layouts and asks a second solver, CP-SAT, for its own proof. I picked an instance where the search ends at the optimum. On most of the instances tried, it stops short.
+
+## Publications
+
+- 2026. *The Mergeable Storage Location Assignment Problem: A Flow-Based Decomposition with Energy and Carbon Accounting.* CIE53, Abu Dhabi. Best Graduate Student Paper Award. [Abstract](https://www.cie2026.science/sections/I17/220)
+- 2026. *Storage Location Assignment with Mergeable Locations.* ROADEF, Tours. [HAL](https://hal.science/hal-05534864)
+- 2025. *Optimizing Automated Warehouse Operations: A Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP).* IEEE SoSE, Tirana. [IEEE](https://ieeexplore.ieee.org/document/11083830), [HAL](https://hal.science/hal-05464805)
+- 2025. *Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP) in Automated Warehouse Environments.* ROADEF, Champs-sur-Marne. [HAL](https://hal.science/hal-05464820)
+- 2024. *Strategic Solutions for Warehouse Optimization: Tackling the Storage Location Assignment Problem.* ROADEF, Amiens. [HAL](https://hal.science/hal-04747824)
+- 2023. *Optimizing Warehouse Storage: The Location Assignment Problem.* ICITEE, Tirana. [HAL](https://hal.science/hal-04333396)
+
+I am first author on all six, with Marwane Bouznif, Dritan Nace and Antoine Jouglet.
+
+## Tools and contact
+
+Python, SQL and C++. Gurobi, CPLEX, Hexaly, HiGHS, OR-Tools and Pyomo.
+
+[LinkedIn](https://www.linkedin.com/in/ermal-belul). I work in English and French.
